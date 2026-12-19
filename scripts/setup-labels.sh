@@ -11,4 +11,5 @@ for repo in Honnaso/honnaso-client Honnaso/honnaso-server; do
   gh label create contract     --repo "$repo" --color 5319E7 --description "계약 변경, 양쪽 동시 반영" --force
   gh label create spec-changed --repo "$repo" --color D93F0B --description "명세 변경, 착수 전 코멘트 확인" --force
   gh label create blocked      --repo "$repo" --color 000000 --description "다른 이슈나 결정 대기"  --force
+  gh label create spec-removed --repo "$repo" --color CCCCCC --description "명세에서 제외됨, 닫기 전 확인" --force
 done
